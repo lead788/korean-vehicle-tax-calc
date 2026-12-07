@@ -1,0 +1,53 @@
+{
+  "name": "korean-vehicle-tax-calc",
+  "version": "1.0.0",
+  "description": "배기량과 차령으로 자동차세를 계산하는 Node.js 라이브러리 | Calculate Korean annual vehicle tax from engine displacement and vehicle age.",
+  "keywords": [
+    "korean",
+    "korea",
+    "vehicle-tax",
+    "car-tax",
+    "tax-calculator",
+    "자동차세",
+    "자동차세계산",
+    "자동차세계산기",
+    "배기량",
+    "차령",
+    "중고차비용",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/vehicle_tax_calc?utm_source=npm&utm_medium=lib&utm_campaign=korean-vehicle-tax-calc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-vehicle-tax-calc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-vehicle-tax-calc/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
