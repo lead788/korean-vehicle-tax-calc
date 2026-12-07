@@ -1,6 +1,6 @@
 {
   "name": "korean-vehicle-tax-calc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "배기량과 차령으로 자동차세를 계산하는 Node.js 라이브러리 | Calculate Korean annual vehicle tax from engine displacement and vehicle age.",
   "keywords": [
     "korean",
