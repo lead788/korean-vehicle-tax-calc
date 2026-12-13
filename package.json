@@ -1,7 +1,7 @@
 {
   "name": "korean-vehicle-tax-calc",
-  "version": "1.0.2",
-  "description": "배기량과 차령으로 자동차세를 계산하는 Node.js 라이브러리 | Calculate Korean annual vehicle tax from engine displacement and vehicle age.",
+  "version": "1.0.3",
+  "description": "배기량과 차령으로 자동차세를 계산하는 Node.js 라이브러리 | Calculate Korean annual vehicle tax from engine displacement and vehicle age. | calcVehicleTax() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
